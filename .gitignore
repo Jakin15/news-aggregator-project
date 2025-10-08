@@ -1,0 +1,55 @@
+# Compiled class files
+target/
+.mvn/
+
+# Log files
+*.log
+
+# IDE files
+.idea/
+*.iml
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+
+### **Step 3: Create a New Repository on GitHub**
+
+1.  Log in to your GitHub account.
+2.  In the top-right corner, click the **+** icon and select **"New repository"**.
+3.  Give your repository a name (e.g., `news-aggregator-project`).
+4.  Choose **"Public"** so others can see it.
+5.  **Do not** initialize it with a README, .gitignore, or license. We already have those.
+6.  Click **"Create repository"**.
+
+GitHub will now show you a page with some commands. We'll use the commands for an "existing repository from the command line."
+
+### **Step 4: Upload Your Code**
+
+Now, we'll use the terminal inside IntelliJ to upload your code.
+
+1.  Open the terminal in IntelliJ (**View > Tool Windows > Terminal**).
+2.  Run the following commands one by one. Press Enter after each one.
+
+    ```bash
+    # Initializes a new Git repository in your project folder
+    git init
+
+    # Adds all your project files to be tracked by Git
+    git add .
+
+    # Saves your files with a descriptive message
+    git commit -m "Initial commit: Add news aggregator project"
+
+    # Links your local project to the repository you created on GitHub
+    # IMPORTANT: Replace the URL with the one from YOUR GitHub repository page!
+    git remote add origin https://github.com/your-username/news-aggregator-project.git
+
+    # Renames the default branch to 'main' to match GitHub's standard
+    git branch -M main
+
+    # Pushes (uploads) your committed files to GitHub
+    git push -u origin main
+
+After the last command finishes, refresh your GitHub repository page in your browser. You will see all your project files there!
